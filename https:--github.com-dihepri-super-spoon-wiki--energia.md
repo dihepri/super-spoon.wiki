@@ -1,7 +1,15 @@
 Welcome to the super- spoon wiki!
 
- Energias renovables:
-son fuentes en que la energía disponible existe en cantidades ilimitadas, de modo que no  se agotan cuando se van utilizando.
+
+echo "# super-spoon" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git remote add origin https://github.com/dihepri/super-spoon.git
+git push -u origin master
+ 
+Energías renovables:
+son fuentes en que la energía disponible existe en cantidades ilimitadas, de modo que no  se agotan  a medida que se van utilizando.
 ejemplo:energía mareomotriz(mareas)es la producida por el movimiento de  las masa de agua de las subidas y bajadas de la marea el oleaje que se origina en el mar por acción del viento.
 energía geotérmica(se obtiene con el aprovechamiento del calor del interior de la tierra.esta energia utiliza
 las aguas termales que se encuentran a poca profundidad y emanan vapor.otra fuente de energía geotérmica es el 
